@@ -1,0 +1,291 @@
+{
+  "version": "venue_25d_0.1.0",
+  "notes": "Configuración editable de un único recinto 2.5D sobre piso común wy=0. Las coordenadas de mundo (wx, wy, wz) se proyectan en perspectiva según la cámara activa.",
+  "viewport": {
+    "width": 1920,
+    "height": 1080,
+    "horizon_y": 540
+  },
+  "cameras": {
+    "CAM_RING": {
+      "label": "CAM_RING (Combate)",
+      "x": 0,
+      "y": 520,
+      "z": 620,
+      "focal": 1180
+    },
+    "CAM_BANDA": {
+      "label": "CAM_BANDA (Banda + Bailarina)",
+      "x": 0,
+      "y": 340,
+      "z": -660,
+      "focal": 1100
+    },
+    "transition": {
+      "duration_s": 2,
+      "arc_lift_y": 145,
+      "near_clip_dz": 140
+    }
+  },
+  "ring": {
+    "wx": 0,
+    "platform_y": 160,
+    "base_z": 1800,
+    "reference_dz": 1180,
+    "fighter_floor_offset_from_bottom": 162,
+    "layers": [
+      {
+        "id": "publico_fondo",
+        "url": "./assets/ring/03_publico.png",
+        "z": 1920,
+        "scale_mul": 1.1
+      },
+      {
+        "id": "luces",
+        "url": "./assets/ring/02_luces.png",
+        "z": 1880,
+        "scale_mul": 1.04
+      },
+      {
+        "id": "cuerdas_traseras",
+        "url": "./assets/ring/04_cuerdas_traseras.png",
+        "z": 1845,
+        "scale_mul": 1.015
+      },
+      {
+        "id": "postes",
+        "url": "./assets/ring/05_postes.png",
+        "z": 1825,
+        "scale_mul": 1.005
+      },
+      {
+        "id": "lona",
+        "url": "./assets/ring/06_lona.png",
+        "z": 1800,
+        "scale_mul": 1
+      },
+      {
+        "id": "cuerdas_delanteras",
+        "url": "./assets/ring/07_cuerdas_delanteras.png",
+        "z": 1755,
+        "scale_mul": 0.985
+      }
+    ],
+    "bell": {
+      "url": "./assets/ring/08_campana_completa.png",
+      "wx": 745,
+      "wy": 155,
+      "wz": 1740,
+      "world_height": 175
+    }
+  },
+  "dancer_v009": {
+    "id": "BAILARINA_v009",
+    "label": "Bailarina v009 (aprobada)",
+    "wx": -20,
+    "wy": 0,
+    "wz": 185,
+    "world_height": 340,
+    "cycle_s": 3,
+    "clearance_radius": 110
+  },
+  "band": [
+    {
+      "id": "YAMI",
+      "name": "Yami (Batería)",
+      "instrument": "bateria",
+      "wx": 165,
+      "wy": 0,
+      "wz": 655,
+      "world_height": 388,
+      "footprint_w": 365,
+      "height_note": "Sentada en batería despejada a la derecha del eje central de la bailarina (rostro y batería 100% visibles)"
+    },
+    {
+      "id": "CHIQUI",
+      "name": "Chiqui (Teclado)",
+      "instrument": "teclado",
+      "wx": -530,
+      "wy": 0,
+      "wz": 510,
+      "world_height": 402,
+      "footprint_w": 225,
+      "height_note": "Teclado izquierdo con pasillo despejado respecto a Chicho y Ramiro"
+    },
+    {
+      "id": "NACHO",
+      "name": "Nacho (Teclado)",
+      "instrument": "teclado",
+      "wx": 560,
+      "wy": 0,
+      "wz": 510,
+      "world_height": 405,
+      "footprint_w": 225,
+      "height_note": "Teclado derecho con pasillo despejado respecto a Danilo y Yuni"
+    },
+    {
+      "id": "CHICHO",
+      "name": "Chicho (Trompeta)",
+      "instrument": "trompeta",
+      "wx": -280,
+      "wy": 0,
+      "wz": 395,
+      "world_height": 344,
+      "footprint_w": 175,
+      "height_note": "Ajustado más bajo que Ramiro/Yuni y claramente más bajo que Danilo a igual profundidad"
+    },
+    {
+      "id": "DANILO",
+      "name": "Danilo (Saxo)",
+      "instrument": "saxo",
+      "wx": 370,
+      "wy": 0,
+      "wz": 395,
+      "world_height": 448,
+      "footprint_w": 185,
+      "height_note": "Ajustado alto (mayor estatura relativa de los vientos y de la banda)"
+    },
+    {
+      "id": "RAMIRO",
+      "name": "Ramiro (Voz y Guitarra)",
+      "instrument": "voz_guitarra",
+      "wx": -705,
+      "wy": 0,
+      "wz": 305,
+      "world_height": 412,
+      "footprint_w": 225,
+      "height_note": "Frente izquierdo"
+    },
+    {
+      "id": "YUNI",
+      "name": "Yuni (Bajo)",
+      "instrument": "bajo",
+      "wx": 710,
+      "wy": 0,
+      "wz": 305,
+      "world_height": 416,
+      "footprint_w": 235,
+      "height_note": "Frente derecho"
+    }
+  ],
+  "crowd_groups": [
+    {
+      "id": "ring_flank_left",
+      "label": "Público pie de ring izq (continuidad)",
+      "kind": "cycle_cluster",
+      "crop_slot": "left_pair",
+      "wx": -860,
+      "wy": -18,
+      "wz": 1510,
+      "world_height": 335,
+      "phase_offset_s": 0,
+      "flip_x": false,
+      "visible_in_both": true
+    },
+    {
+      "id": "ring_flank_right",
+      "label": "Público pie de ring der (continuidad)",
+      "kind": "cycle_cluster",
+      "crop_slot": "right_pair",
+      "wx": 875,
+      "wy": -18,
+      "wz": 1510,
+      "world_height": 335,
+      "phase_offset_s": 0.52,
+      "flip_x": false,
+      "visible_in_both": true
+    },
+    {
+      "id": "bridge_mid_left",
+      "label": "Público puente izq (detrás del horizonte oscuro)",
+      "kind": "cycle_cluster",
+      "crop_slot": "full",
+      "wx": -540,
+      "wy": -28,
+      "wz": 1535,
+      "world_height": 315,
+      "phase_offset_s": 0.24,
+      "flip_x": true,
+      "visible_in_both": true
+    },
+    {
+      "id": "bridge_mid_center",
+      "label": "Público puente centro (pie de ring)",
+      "kind": "cycle_cluster",
+      "crop_slot": "full",
+      "wx": -35,
+      "wy": -30,
+      "wz": 1545,
+      "world_height": 305,
+      "phase_offset_s": 0.71,
+      "flip_x": false,
+      "visible_in_both": true
+    },
+    {
+      "id": "bridge_mid_right",
+      "label": "Público puente der (detrás del horizonte oscuro)",
+      "kind": "cycle_cluster",
+      "crop_slot": "full",
+      "wx": 520,
+      "wy": -28,
+      "wz": 1535,
+      "world_height": 315,
+      "phase_offset_s": 0.88,
+      "flip_x": false,
+      "visible_in_both": true
+    },
+    {
+      "id": "hall_far_left",
+      "label": "Público lateral salón izq (continuidad)",
+      "kind": "cycle_cluster",
+      "crop_slot": "right_pair",
+      "wx": -1280,
+      "wy": -22,
+      "wz": 1525,
+      "world_height": 330,
+      "phase_offset_s": 0.37,
+      "flip_x": false,
+      "visible_in_both": false
+    },
+    {
+      "id": "hall_far_right",
+      "label": "Público lateral salón der (continuidad)",
+      "kind": "cycle_cluster",
+      "crop_slot": "left_pair",
+      "wx": 1290,
+      "wy": -22,
+      "wz": 1525,
+      "world_height": 330,
+      "phase_offset_s": 0.14,
+      "flip_x": true,
+      "visible_in_both": false
+    }
+  ],
+  "sequence": {
+    "sim_hz": 120,
+    "video_fps": 24,
+    "preroll_s": 0,
+    "total_duration_s": 30.5,
+    "audio_wav_url": "./assets/audio/sound_setters_demo.mp3",
+    "markers_provisional": [
+      {
+        "id": "campana_inicio",
+        "song_time_s": 0.84,
+        "label": "Campana inicio (PROVISIONAL)",
+        "provisional": true
+      },
+      {
+        "id": "campana_pico",
+        "song_time_s": 1.1,
+        "label": "Campana pico (PROVISIONAL)",
+        "provisional": true
+      },
+      {
+        "id": "primer_pico_bateria",
+        "song_time_s": 2.76,
+        "label": "Primer pico batería (PROVISIONAL)",
+        "provisional": true
+      }
+    ]
+  }
+}

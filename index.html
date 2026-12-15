@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Sound Setters — Demo Web en Desarrollo</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2311100d'/%3E%3Ctext x='16' y='22' font-size='16' font-family='Georgia,serif' font-weight='bold' text-anchor='middle' fill='%23e0b33f'%3ES%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./src/web/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>THE SOUND SETTERS</h1>
+      <span class="dev-badge">Demo en desarrollo</span>
+      <span class="desktop-note">Computadora con teclado</span>
+    </div>
+
+    <div class="top-actions">
+      <div class="mode-switch" role="group" aria-label="Modo principal">
+        <button id="btnModePlay" class="btn">🥊 Jugar</button>
+        <button id="btnModeDemo" class="btn primary">🎬 Ver demo</button>
+      </div>
+      <button id="btnReset" class="btn">↺ Reiniciar</button>
+      <div class="audio-ctrl" aria-label="Control de sonido">
+        <button id="btnMute" class="btn xs" title="Silenciar o activar audio">🔊</button>
+        <input id="rngVolume" type="range" min="0" max="100" value="85" step="1" aria-label="Volumen" />
+        <span id="lblVolume" class="vol-num">85%</span>
+      </div>
+      <button id="btnToggleDrawer" class="btn xs">⚙ Opciones</button>
+    </div>
+  </header>
+
+  <main class="stage-layout">
+    <section class="stage-main">
+      <div class="canvas-frame">
+        <canvas id="venueCanvas" width="1920" height="1080"></canvas>
+
+        <!-- Pantalla inicial con clic explícito para desbloquear audio -->
+        <div id="splashOverlay" class="splash-overlay">
+          <img class="splash-bg" src="./assets/presentacion/01_flyer_original_1920x1080_v005.png" alt="The Sound Setters — Flyer" />
+          <div class="splash-scrim"></div>
+          <div class="splash-card">
+            <span class="dev-badge large">Demo en desarrollo</span>
+            <h2>THE SOUND SETTERS</h2>
+            <p class="splash-sub">Base jugable de boxeo lateral + recinto 2.5D con banda y bailarina sincronizados con la canción.</p>
+            <div class="splash-buttons">
+              <button id="btnSplashPlay" class="btn hero primary">🥊 Jugar</button>
+              <button id="btnSplashDemo" class="btn hero">🎬 Ver demo</button>
+            </div>
+            <p class="splash-hint">Hacé clic en una opción para iniciar el sonido · Optimizado para computadora con teclado.</p>
+          </div>
+        </div>
+
+        <div id="loadingOverlay" class="loading-overlay">Cargando The Sound Setters...</div>
+      </div>
+
+      <!-- Controles visibles para modo JUGAR (2 jugadores teclado) -->
+      <div id="playControlsBar" class="controls-strip hidden">
+        <div class="fighter-keys">
+          <strong>JACKIE OPEL (Izq.):</strong>
+          <span><kbd id="kJLeft">A</kbd><kbd id="kJRight">D</kbd> Mover</span>
+          <span><kbd id="kJJab">F</kbd> Jab</span>
+          <span><kbd id="kJRecto">G</kbd> Recto</span>
+          <span><kbd id="kJBlock">S</kbd> Bloqueo</span>
+        </div>
+        <div class="fighter-keys">
+          <strong>KEN BOOTHE (Der.):</strong>
+          <span><kbd id="kKLeft">←</kbd><kbd id="kKRight">→</kbd> Mover</span>
+          <span><kbd id="kKJab">J</kbd> Jab</span>
+          <span><kbd id="kKRecto">K</kbd> Recto</span>
+          <span><kbd id="kKBlock">L</kbd> Bloqueo</span>
+        </div>
+        <div class="play-actions">
+          <button id="btnNextRound" class="btn primary xs hidden">▶ Próximo Round</button>
+          <button id="btnDownloadReplay" class="btn xs">⬇ Descargar Replay JSON</button>
+        </div>
+      </div>
+
+      <!-- Barra de transporte compacta para modo VER DEMO -->
+      <div id="demoControlsBar" class="transport-bar">
+        <div class="row">
+          <button id="btnPlayPause" class="btn primary">▶ Reproducir</button>
+          <button id="btnCamAuto" class="btn primary xs">Auto (Ring ↔ Banda)</button>
+          <button id="btnCamRing" class="btn xs">Ring</button>
+          <button id="btnCamBand" class="btn xs">Banda</button>
+          <button id="btnExcerptLoop" class="btn xs">🔁 Tramo Musical (38.4–48.0 s)</button>
+          <button id="btnRevYami" class="btn xs">Yami</button>
+          <button id="btnRevRamiro" class="btn xs">Ramiro</button>
+          <span class="time-pill" id="lblTime">0.00 s</span>
+          <span class="phase-pill" id="lblStageMode">Listo</span>
+        </div>
+        <div class="timeline-wrap">
+          <input type="range" id="seekTimeline" min="0" max="3660" value="0" step="5" aria-label="Línea de tiempo" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Panel opcional desplegable (Variante B/A, reasignar teclas, guías y descargas JSON) -->
+    <aside id="optionsDrawer" class="side-drawer hidden">
+      <div class="card">
+        <h3>Vista y Comparación</h3>
+        <div class="grid-2">
+          <button id="btnVariantB" class="btn xs primary">Variante B (Principal)</button>
+          <button id="btnVariantA" class="btn xs">Variante A (Base)</button>
+          <button id="btnAnimAudio" class="btn xs primary">Banda: Audio</button>
+          <button id="btnAnimLegacy" class="btn xs">Banda: Anterior</button>
+        </div>
+        <label class="chk-row"><input type="checkbox" id="chkGuides" /> Mostrar guías de dirección</label>
+        <label class="chk-row"><input type="checkbox" id="chkHud" checked /> Mostrar HUD de energía</label>
+        <div class="row" style="margin-top:8px;">
+          <button id="btnStepBack" class="btn xs">−1f (24fps)</button>
+          <button id="btnStepFwd" class="btn xs">+1f (24fps)</button>
+          <select id="selSpeed" aria-label="Velocidad">
+            <option value="1">1.0x</option>
+            <option value="0.5">0.5x</option>
+            <option value="0.25">0.25x</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Teclas configurables (Modo Jugar)</h3>
+        <div id="keybindBox" class="keybind-box"></div>
+        <button id="btnResetKeys" class="btn xs" style="margin-top:6px; width:100%;">Restaurar teclas por defecto</button>
+      </div>
+
+      <div class="card">
+        <h3>Exportar JSON (modo estático)</h3>
+        <p class="note">Sin servidor local, la configuración y las partidas grabadas se exportan como descarga JSON:</p>
+        <div class="grid-2" style="margin-top:6px;">
+          <button id="btnDownloadConfig" class="btn xs">⬇ Config JSON</button>
+          <button id="btnDownloadReplaySide" class="btn xs">⬇ Replay JSON</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Estado</h3>
+        <div id="lblNotice" class="meta-box">Demo en desarrollo lista.</div>
+      </div>
+    </aside>
+  </main>
+
+  <script type="module" src="./src/ui/demo_app.js"></script>
+</body>
+</html>

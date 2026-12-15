@@ -1,0 +1,541 @@
+{
+  "RAMIRO": {
+    "05_microfono_fijo": {
+      "archivo": "05_ramiro_microfono_fijo.png",
+      "size": [
+        157,
+        959
+      ],
+      "pivote_local": [
+        78,
+        955
+      ],
+      "pivote_canvas": [
+        350,
+        1088
+      ],
+      "bbox": [
+        272,
+        133,
+        429,
+        1092
+      ]
+    },
+    "02_cabeza": {
+      "archivo": "02_ramiro_cabeza.png",
+      "size": [
+        180,
+        248
+      ],
+      "pivote_local": [
+        89,
+        220
+      ],
+      "pivote_canvas": [
+        248,
+        222
+      ],
+      "bbox": [
+        159,
+        2,
+        339,
+        250
+      ]
+    },
+    "04_antebrazo_rasgueo": {
+      "archivo": "04_ramiro_antebrazo_rasgueo.png",
+      "size": [
+        221,
+        172
+      ],
+      "pivote_local": [
+        40,
+        34
+      ],
+      "pivote_canvas": [
+        46,
+        418
+      ],
+      "bbox": [
+        6,
+        384,
+        227,
+        556
+      ]
+    },
+    "03_guitarra": {
+      "archivo": "03_ramiro_guitarra.png",
+      "size": [
+        557,
+        390
+      ],
+      "pivote_local": [
+        215,
+        197
+      ],
+      "pivote_canvas": [
+        255,
+        468
+      ],
+      "bbox": [
+        40,
+        271,
+        597,
+        661
+      ]
+    },
+    "01_cuerpo_base": {
+      "archivo": "01_ramiro_cuerpo_base.png",
+      "size": [
+        595,
+        910
+      ],
+      "pivote_local": [
+        233,
+        907
+      ],
+      "pivote_canvas": [
+        235,
+        1075
+      ],
+      "bbox": [
+        2,
+        168,
+        597,
+        1078
+      ]
+    }
+  },
+  "YAMI": {
+    "05_platillo_izq": {
+      "archivo": "05_yami_platillo_izq.png",
+      "size": [
+        267,
+        100
+      ],
+      "pivote_local": [
+        145,
+        29
+      ],
+      "pivote_canvas": [
+        189,
+        232
+      ],
+      "bbox": [
+        44,
+        203,
+        311,
+        303
+      ]
+    },
+    "06_platillo_der": {
+      "archivo": "06_yami_platillo_der.png",
+      "size": [
+        245,
+        93
+      ],
+      "pivote_local": [
+        115,
+        26
+      ],
+      "pivote_canvas": [
+        755,
+        196
+      ],
+      "bbox": [
+        640,
+        170,
+        885,
+        263
+      ]
+    },
+    "03_brazo_der_baqueta": {
+      "archivo": "03_yami_brazo_der_baqueta.png",
+      "size": [
+        342,
+        172
+      ],
+      "pivote_local": [
+        34,
+        127
+      ],
+      "pivote_canvas": [
+        244,
+        364
+      ],
+      "bbox": [
+        210,
+        237,
+        552,
+        409
+      ]
+    },
+    "04_brazo_izq_baqueta": {
+      "archivo": "04_yami_brazo_izq_baqueta.png",
+      "size": [
+        196,
+        232
+      ],
+      "pivote_local": [
+        38,
+        198
+      ],
+      "pivote_canvas": [
+        516,
+        344
+      ],
+      "bbox": [
+        478,
+        146,
+        674,
+        378
+      ]
+    },
+    "02_torso_cabeza": {
+      "archivo": "02_yami_torso_cabeza.png",
+      "size": [
+        344,
+        448
+      ],
+      "pivote_local": [
+        198,
+        413
+      ],
+      "pivote_canvas": [
+        404,
+        415
+      ],
+      "bbox": [
+        206,
+        2,
+        550,
+        450
+      ]
+    },
+    "01_bateria_fija": {
+      "archivo": "01_yami_bateria_fija.png",
+      "size": [
+        919,
+        746
+      ],
+      "pivote_local": [
+        460,
+        736
+      ],
+      "pivote_canvas": [
+        462,
+        905
+      ],
+      "bbox": [
+        2,
+        169,
+        921,
+        915
+      ]
+    }
+  },
+  "YUNI": {
+    "02_mano_pulsacion": {
+      "archivo": "02_yuni_mano_pulsacion.png",
+      "size": [
+        216,
+        204
+      ],
+      "pivote_local": [
+        51,
+        41
+      ],
+      "pivote_canvas": [
+        62,
+        392
+      ],
+      "bbox": [
+        11,
+        351,
+        227,
+        555
+      ]
+    },
+    "01_cuerpo_bajo_base": {
+      "archivo": "01_yuni_cuerpo_bajo_base.png",
+      "size": [
+        648,
+        1080
+      ],
+      "pivote_local": [
+        283,
+        1066
+      ],
+      "pivote_canvas": [
+        285,
+        1068
+      ],
+      "bbox": [
+        2,
+        2,
+        650,
+        1082
+      ]
+    }
+  },
+  "CHIQUI": {
+    "03_brazo_izq": {
+      "archivo": "03_chiqui_brazo_izq.png",
+      "size": [
+        196,
+        191
+      ],
+      "pivote_local": [
+        155,
+        34
+      ],
+      "pivote_canvas": [
+        296,
+        354
+      ],
+      "bbox": [
+        141,
+        320,
+        337,
+        511
+      ]
+    },
+    "04_brazo_der": {
+      "archivo": "04_chiqui_brazo_der.png",
+      "size": [
+        264,
+        191
+      ],
+      "pivote_local": [
+        215,
+        30
+      ],
+      "pivote_canvas": [
+        488,
+        368
+      ],
+      "bbox": [
+        273,
+        338,
+        537,
+        529
+      ]
+    },
+    "02_torso_cabeza": {
+      "archivo": "02_chiqui_torso_cabeza.png",
+      "size": [
+        349,
+        478
+      ],
+      "pivote_local": [
+        172,
+        453
+      ],
+      "pivote_canvas": [
+        415,
+        455
+      ],
+      "bbox": [
+        243,
+        2,
+        592,
+        480
+      ]
+    },
+    "01_teclado_piernas_fijo": {
+      "archivo": "01_chiqui_teclado_piernas_fijo.png",
+      "size": [
+        614,
+        664
+      ],
+      "pivote_local": [
+        308,
+        650
+      ],
+      "pivote_canvas": [
+        310,
+        1090
+      ],
+      "bbox": [
+        2,
+        440,
+        616,
+        1104
+      ]
+    }
+  },
+  "NACHO": {
+    "03_brazo_izq": {
+      "archivo": "03_nacho_brazo_izq.png",
+      "size": [
+        184,
+        189
+      ],
+      "pivote_local": [
+        140,
+        30
+      ],
+      "pivote_canvas": [
+        286,
+        352
+      ],
+      "bbox": [
+        146,
+        322,
+        330,
+        511
+      ]
+    },
+    "04_brazo_der": {
+      "archivo": "04_nacho_brazo_der.png",
+      "size": [
+        265,
+        207
+      ],
+      "pivote_local": [
+        208,
+        38
+      ],
+      "pivote_canvas": [
+        522,
+        360
+      ],
+      "bbox": [
+        314,
+        322,
+        579,
+        529
+      ]
+    },
+    "02_torso_cabeza": {
+      "archivo": "02_nacho_torso_cabeza.png",
+      "size": [
+        399,
+        483
+      ],
+      "pivote_local": [
+        194,
+        456
+      ],
+      "pivote_canvas": [
+        425,
+        458
+      ],
+      "bbox": [
+        231,
+        2,
+        630,
+        485
+      ]
+    },
+    "01_teclado_piernas_fijo": {
+      "archivo": "01_nacho_teclado_piernas_fijo.png",
+      "size": [
+        622,
+        691
+      ],
+      "pivote_local": [
+        318,
+        677
+      ],
+      "pivote_canvas": [
+        320,
+        1102
+      ],
+      "bbox": [
+        2,
+        425,
+        624,
+        1116
+      ]
+    }
+  },
+  "CHICHO": {
+    "01_piernas_fijas": {
+      "archivo": "01_chicho_piernas_fijas.png",
+      "size": [
+        410,
+        597
+      ],
+      "pivote_local": [
+        152,
+        584
+      ],
+      "pivote_canvas": [
+        200,
+        1095
+      ],
+      "bbox": [
+        48,
+        511,
+        458,
+        1108
+      ]
+    },
+    "02_torso_trompeta": {
+      "archivo": "02_chicho_torso_trompeta.png",
+      "size": [
+        596,
+        583
+      ],
+      "pivote_local": [
+        198,
+        556
+      ],
+      "pivote_canvas": [
+        200,
+        558
+      ],
+      "bbox": [
+        2,
+        2,
+        598,
+        585
+      ]
+    }
+  },
+  "DANILO": {
+    "01_piernas_fijas": {
+      "archivo": "01_danilo_piernas_fijas.png",
+      "size": [
+        441,
+        515
+      ],
+      "pivote_local": [
+        175,
+        504
+      ],
+      "pivote_canvas": [
+        225,
+        1085
+      ],
+      "bbox": [
+        50,
+        581,
+        491,
+        1096
+      ]
+    },
+    "02_torso_saxo": {
+      "archivo": "02_danilo_torso_saxo.png",
+      "size": [
+        432,
+        663
+      ],
+      "pivote_local": [
+        223,
+        613
+      ],
+      "pivote_canvas": [
+        225,
+        615
+      ],
+      "bbox": [
+        2,
+        2,
+        434,
+        665
+      ]
+    }
+  }
+}

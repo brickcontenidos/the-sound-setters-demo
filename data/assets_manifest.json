@@ -1,0 +1,1550 @@
+{
+  "manifest_version": "assets_proto_0.1.0",
+  "library_approval_status": "NO_APROBADA_USO_PROVISIONAL",
+  "library_approval_note": "Todos los recursos de boxeadores en este prototipo provienen de v004/v005 y se cargan como PROVISIONALES para validar lógica, timing, replay y sincronía. La auditoría v005 rechazó la biblioteca como definitiva.",
+  "format_notes": "Formato atlas independiente de resolución: cada frame declara rect (x,y,w,h), trim_offset y pivot en su hoja, más source_master_size [2400,3000] y unit_scale_from_master para admitir hojas empaquetadas con offsets o distintas resoluciones sin modificar el renderer.",
+  "master_reference": {
+    "canvas_size": [
+      2400,
+      3000
+    ],
+    "floor_y": 2777,
+    "anchor": [
+      1200,
+      2777
+    ]
+  },
+  "stage": {
+    "base_size": [
+      1920,
+      1080
+    ],
+    "layers": [
+      {
+        "id": "fondo",
+        "url": "./assets/ring/01_fondo.png",
+        "z": 0,
+        "native_size": [
+          3840,
+          2160
+        ]
+      },
+      {
+        "id": "luces",
+        "url": "./assets/ring/02_luces.png",
+        "z": 1,
+        "native_size": [
+          3840,
+          2160
+        ]
+      },
+      {
+        "id": "publico",
+        "url": "./assets/ring/03_publico.png",
+        "z": 2,
+        "native_size": [
+          3840,
+          2160
+        ]
+      },
+      {
+        "id": "cuerdas_traseras",
+        "url": "./assets/ring/04_cuerdas_traseras.png",
+        "z": 3,
+        "native_size": [
+          3840,
+          2160
+        ]
+      },
+      {
+        "id": "postes",
+        "url": "./assets/ring/05_postes.png",
+        "z": 4,
+        "native_size": [
+          3840,
+          2160
+        ]
+      },
+      {
+        "id": "lona",
+        "url": "./assets/ring/06_lona.png",
+        "z": 5,
+        "native_size": [
+          3840,
+          2160
+        ]
+      },
+      {
+        "id": "cuerdas_delanteras",
+        "url": "./assets/ring/07_cuerdas_delanteras.png",
+        "z": 20,
+        "native_size": [
+          3840,
+          2160
+        ]
+      }
+    ]
+  },
+  "presentation": {
+    "flyer_original": {
+      "url": "./assets/presentacion/01_flyer_original_1920x1080_v005.png",
+      "native_size": [
+        1920,
+        1080
+      ],
+      "status": "PROVISIONAL_UTILIZABLE"
+    },
+    "hud_marco": {
+      "url": "./assets/presentacion/05_hud_marco_barras_sin_round_v005.png",
+      "native_size": [
+        1920,
+        220
+      ],
+      "slots": {
+        "JACKIE": {
+          "x": 89,
+          "y": 78,
+          "w": 724,
+          "h": 34,
+          "fill_from": "left"
+        },
+        "KEN": {
+          "x": 1107,
+          "y": 78,
+          "w": 724,
+          "h": 34,
+          "fill_from": "right"
+        }
+      },
+      "status": "PROVISIONAL_UTILIZABLE"
+    },
+    "hud_fill_jackie": {
+      "url": "./assets/presentacion/05_hud_barra_relleno_jackie_v005.png",
+      "native_size": [
+        724,
+        34
+      ]
+    },
+    "hud_fill_ken": {
+      "url": "./assets/presentacion/05_hud_barra_relleno_ken_v005.png",
+      "native_size": [
+        724,
+        34
+      ]
+    }
+  },
+  "vfx": {
+    "impacto_leve": {
+      "sheet_url": "./assets/vfx/impacto_leve_sheet.png",
+      "sheet_size": [
+        1200,
+        300
+      ],
+      "unit_scale_from_master": 0.5,
+      "status": "PROVISIONAL_UTILIZABLE",
+      "frames": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 300,
+          "h": 300,
+          "trim_offset_x": 0,
+          "trim_offset_y": 0,
+          "source_w": 300,
+          "source_h": 300,
+          "pivot_x": 150,
+          "pivot_y": 150,
+          "duration_24fps": 2
+        },
+        {
+          "x": 300,
+          "y": 0,
+          "w": 300,
+          "h": 300,
+          "trim_offset_x": 0,
+          "trim_offset_y": 0,
+          "source_w": 300,
+          "source_h": 300,
+          "pivot_x": 150,
+          "pivot_y": 150,
+          "duration_24fps": 2
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "w": 300,
+          "h": 300,
+          "trim_offset_x": 0,
+          "trim_offset_y": 0,
+          "source_w": 300,
+          "source_h": 300,
+          "pivot_x": 150,
+          "pivot_y": 150,
+          "duration_24fps": 2
+        },
+        {
+          "x": 900,
+          "y": 0,
+          "w": 300,
+          "h": 300,
+          "trim_offset_x": 0,
+          "trim_offset_y": 0,
+          "source_w": 300,
+          "source_h": 300,
+          "pivot_x": 150,
+          "pivot_y": 150,
+          "duration_24fps": 2
+        }
+      ]
+    },
+    "impacto_fuerte": {
+      "sheet_url": "./assets/vfx/impacto_fuerte_sheet.png",
+      "sheet_size": [
+        2000,
+        400
+      ],
+      "unit_scale_from_master": 0.5,
+      "status": "PROVISIONAL_UTILIZABLE",
+      "frames": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 400,
+          "h": 400,
+          "trim_offset_x": 0,
+          "trim_offset_y": 0,
+          "source_w": 400,
+          "source_h": 400,
+          "pivot_x": 200,
+          "pivot_y": 200,
+          "duration_24fps": 2
+        },
+        {
+          "x": 400,
+          "y": 0,
+          "w": 400,
+          "h": 400,
+          "trim_offset_x": 0,
+          "trim_offset_y": 0,
+          "source_w": 400,
+          "source_h": 400,
+          "pivot_x": 200,
+          "pivot_y": 200,
+          "duration_24fps": 2
+        },
+        {
+          "x": 800,
+          "y": 0,
+          "w": 400,
+          "h": 400,
+          "trim_offset_x": 0,
+          "trim_offset_y": 0,
+          "source_w": 400,
+          "source_h": 400,
+          "pivot_x": 200,
+          "pivot_y": 200,
+          "duration_24fps": 2
+        },
+        {
+          "x": 1200,
+          "y": 0,
+          "w": 400,
+          "h": 400,
+          "trim_offset_x": 0,
+          "trim_offset_y": 0,
+          "source_w": 400,
+          "source_h": 400,
+          "pivot_x": 200,
+          "pivot_y": 200,
+          "duration_24fps": 2
+        },
+        {
+          "x": 1600,
+          "y": 0,
+          "w": 400,
+          "h": 400,
+          "trim_offset_x": 0,
+          "trim_offset_y": 0,
+          "source_w": 400,
+          "source_h": 400,
+          "pivot_x": 200,
+          "pivot_y": 200,
+          "duration_24fps": 2
+        }
+      ]
+    },
+    "bloqueo": {
+      "sheet_url": "./assets/vfx/bloqueo_sheet.png",
+      "sheet_size": [
+        1440,
+        300
+      ],
+      "unit_scale_from_master": 0.5,
+      "status": "PROVISIONAL_UTILIZABLE",
+      "frames": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 360,
+          "h": 300,
+          "trim_offset_x": 0,
+          "trim_offset_y": 0,
+          "source_w": 360,
+          "source_h": 300,
+          "pivot_x": 155,
+          "pivot_y": 150,
+          "duration_24fps": 2
+        },
+        {
+          "x": 360,
+          "y": 0,
+          "w": 360,
+          "h": 300,
+          "trim_offset_x": 0,
+          "trim_offset_y": 0,
+          "source_w": 360,
+          "source_h": 300,
+          "pivot_x": 155,
+          "pivot_y": 150,
+          "duration_24fps": 2
+        },
+        {
+          "x": 720,
+          "y": 0,
+          "w": 360,
+          "h": 300,
+          "trim_offset_x": 0,
+          "trim_offset_y": 0,
+          "source_w": 360,
+          "source_h": 300,
+          "pivot_x": 155,
+          "pivot_y": 150,
+          "duration_24fps": 2
+        },
+        {
+          "x": 1080,
+          "y": 0,
+          "w": 360,
+          "h": 300,
+          "trim_offset_x": 0,
+          "trim_offset_y": 0,
+          "source_w": 360,
+          "source_h": 300,
+          "pivot_x": 155,
+          "pivot_y": 150,
+          "duration_24fps": 2
+        }
+      ]
+    },
+    "trazo_golpe": {
+      "sheet_url": "./assets/vfx/trazo_golpe_sheet.png",
+      "sheet_size": [
+        1600,
+        300
+      ],
+      "unit_scale_from_master": 0.5,
+      "status": "PROVISIONAL_UTILIZABLE",
+      "frames": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 400,
+          "h": 300,
+          "trim_offset_x": 0,
+          "trim_offset_y": 0,
+          "source_w": 400,
+          "source_h": 300,
+          "pivot_x": 210,
+          "pivot_y": 150,
+          "duration_24fps": 1
+        },
+        {
+          "x": 400,
+          "y": 0,
+          "w": 400,
+          "h": 300,
+          "trim_offset_x": 0,
+          "trim_offset_y": 0,
+          "source_w": 400,
+          "source_h": 300,
+          "pivot_x": 210,
+          "pivot_y": 150,
+          "duration_24fps": 2
+        },
+        {
+          "x": 800,
+          "y": 0,
+          "w": 400,
+          "h": 300,
+          "trim_offset_x": 0,
+          "trim_offset_y": 0,
+          "source_w": 400,
+          "source_h": 300,
+          "pivot_x": 210,
+          "pivot_y": 150,
+          "duration_24fps": 2
+        },
+        {
+          "x": 1200,
+          "y": 0,
+          "w": 400,
+          "h": 300,
+          "trim_offset_x": 0,
+          "trim_offset_y": 0,
+          "source_w": 400,
+          "source_h": 300,
+          "pivot_x": 210,
+          "pivot_y": 150,
+          "duration_24fps": 1
+        }
+      ]
+    }
+  },
+  "fighters": {
+    "JACKIE": {
+      "display_name": "Jackie Opel",
+      "facing": 1,
+      "actions": {
+        "guardia_viva": {
+          "sheet_url": "./assets/boxeadores/JACKIE/jackie_guardia_viva_sheet.png",
+          "sheet_size": [
+            1800,
+            750
+          ],
+          "source_master_size": [
+            2400,
+            3000
+          ],
+          "unit_scale_from_master": 0.25,
+          "provisional": true,
+          "quality_status": "PROVISIONAL_NECESITA_CORRECCION",
+          "source_origin": "f1 integral v004; f2-f3 rig rotado (v005)",
+          "audit_defects": [
+            "Corte leve en unión cuello/hombro al rotar piezas en f2-f3.",
+            "Desnivel menor de suelas (~12 px en fuente) heredado de base."
+          ],
+          "frames": [
+            {
+              "x": 0,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 4,
+              "label": "f1 guardia alta (integral v004)"
+            },
+            {
+              "x": 600,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 4,
+              "label": "f2 respira (rig provisional)"
+            },
+            {
+              "x": 1200,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 4,
+              "label": "f3 pulso (rig provisional)"
+            }
+          ]
+        },
+        "avance": {
+          "sheet_url": "./assets/boxeadores/JACKIE/jackie_avance_sheet.png",
+          "sheet_size": [
+            2400,
+            750
+          ],
+          "source_master_size": [
+            2400,
+            3000
+          ],
+          "unit_scale_from_master": 0.25,
+          "provisional": true,
+          "quality_status": "PROVISIONAL_NECESITA_CORRECCION",
+          "source_origin": "f1-f3 rig rotado + f4 integral v004",
+          "audit_defects": [
+            "Desplazamiento del pie de apoyo entre fases.",
+            "Salto visual entre piezas de rig (f1-f3) y dibujo integral (f4)."
+          ],
+          "frames": [
+            {
+              "x": 0,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 3,
+              "label": "f1 despegue (rig)"
+            },
+            {
+              "x": 600,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 3,
+              "label": "f2 paso (rig)"
+            },
+            {
+              "x": 1200,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 3,
+              "label": "f3 traslado (rig)"
+            },
+            {
+              "x": 1800,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 3,
+              "label": "f4 cierre (integral v004)"
+            }
+          ]
+        },
+        "retroceso": {
+          "sheet_url": "./assets/boxeadores/JACKIE/jackie_retroceso_sheet.png",
+          "sheet_size": [
+            2400,
+            750
+          ],
+          "source_master_size": [
+            2400,
+            3000
+          ],
+          "unit_scale_from_master": 0.25,
+          "provisional": true,
+          "quality_status": "PROVISIONAL_NECESITA_CORRECCION",
+          "source_origin": "f1-f3 rig + f4 integral v004",
+          "audit_defects": [
+            "Cambio de volumen del short entre f3 y f4.",
+            "Pie de apoyo sin bloqueo físico en traslación."
+          ],
+          "frames": [
+            {
+              "x": 0,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 3,
+              "label": "f1 paso atrás (rig)"
+            },
+            {
+              "x": 600,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 3,
+              "label": "f2 apoyo trasero (rig)"
+            },
+            {
+              "x": 1200,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 3,
+              "label": "f3 recogida (rig)"
+            },
+            {
+              "x": 1800,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 3,
+              "label": "f4 cierre (integral v004)"
+            }
+          ]
+        },
+        "jab": {
+          "sheet_url": "./assets/boxeadores/JACKIE/jackie_jab_sheet.png",
+          "sheet_size": [
+            3000,
+            750
+          ],
+          "source_master_size": [
+            2400,
+            3000
+          ],
+          "unit_scale_from_master": 0.25,
+          "provisional": true,
+          "quality_status": "PROVISIONAL_UTILIZABLE_REFERENCIA_v004",
+          "source_origin": "f1-f5 dibujos integrales v004",
+          "audit_defects": [
+            "Mejor base actual (sin muesca de hombro), pero aún pendiente de unificación fina de rostro/trama/botas y aprobación definitiva en movimiento."
+          ],
+          "frames": [
+            {
+              "x": 0,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 1,
+              "label": "f1 guardia (integral v004)"
+            },
+            {
+              "x": 600,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 2,
+              "label": "f2 preparación (integral v004)"
+            },
+            {
+              "x": 1200,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 2,
+              "label": "f3 salida (integral v004)"
+            },
+            {
+              "x": 1800,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 3,
+              "label": "f4 extensión máxima (integral v004)"
+            },
+            {
+              "x": 2400,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 2,
+              "label": "f5 recuperación (integral v004)"
+            }
+          ]
+        },
+        "recto": {
+          "sheet_url": "./assets/boxeadores/JACKIE/jackie_recto_sheet.png",
+          "sheet_size": [
+            2400,
+            750
+          ],
+          "source_master_size": [
+            2400,
+            3000
+          ],
+          "unit_scale_from_master": 0.25,
+          "provisional": true,
+          "quality_status": "PROVISIONAL_NECESITA_RECONSTRUCCION",
+          "source_origin": "f1-f4 rig con brazo rotado + 12b_bronca",
+          "audit_defects": [
+            "Golpe armado rotando brazo rígido sin giro real de torso/cadera ni escorzo pectoral.",
+            "Alcance visual del puño queda corto (dx=+113 px en celda) respecto a la hitbox lógica.",
+            "Tope horizontal de 13_brazo_der visible sobre trapecio (y=633) y corte recto bajo mandíbula (y=636)."
+          ],
+          "frames": [
+            {
+              "x": 0,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 3,
+              "label": "f1 carga (rig rechazado)"
+            },
+            {
+              "x": 600,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 2,
+              "label": "f2 salida (rig rechazado)"
+            },
+            {
+              "x": 1200,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 4,
+              "label": "f3 extensión (rig corto rechazado)"
+            },
+            {
+              "x": 1800,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 4,
+              "label": "f4 retorno (rig rechazado)"
+            }
+          ]
+        },
+        "bloqueo_alto": {
+          "sheet_url": "./assets/boxeadores/JACKIE/jackie_bloqueo_alto_sheet.png",
+          "sheet_size": [
+            1800,
+            750
+          ],
+          "source_master_size": [
+            2400,
+            3000
+          ],
+          "unit_scale_from_master": 0.25,
+          "provisional": true,
+          "quality_status": "PROVISIONAL_NECESITA_CORRECCION",
+          "source_origin": "f1-f3 rig rotado (v005)",
+          "audit_defects": [
+            "Guantes demasiado separados para un bloqueo alto compacto.",
+            "Salto postural al volver a guardia v004."
+          ],
+          "frames": [
+            {
+              "x": 0,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 2,
+              "label": "f1 subida (rig)"
+            },
+            {
+              "x": 600,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 4,
+              "label": "f2 absorción (rig)"
+            },
+            {
+              "x": 1200,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 2,
+              "label": "f3 retorno (rig)"
+            }
+          ]
+        },
+        "reaccion_golpe": {
+          "sheet_url": "./assets/boxeadores/JACKIE/jackie_golpe_cabeza_sheet.png",
+          "sheet_size": [
+            1800,
+            750
+          ],
+          "source_master_size": [
+            2400,
+            3000
+          ],
+          "unit_scale_from_master": 0.25,
+          "provisional": true,
+          "quality_status": "PROVISIONAL_NECESITA_CORRECCION",
+          "source_origin": "f1-f3 golpe_cabeza rig + 12b_bronca",
+          "audit_defects": [
+            "Corte angular oscuro bajo mandíbula (y=636).",
+            "Escalón delantero sobre pectoral/hombro en f2."
+          ],
+          "frames": [
+            {
+              "x": 0,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 3,
+              "label": "f1 impacto (rig + bronca)"
+            },
+            {
+              "x": 600,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 4,
+              "label": "f2 máxima cesión (rig + bronca)"
+            },
+            {
+              "x": 1200,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 3,
+              "label": "f3 recuperación (rig + bronca)"
+            }
+          ]
+        }
+      }
+    },
+    "KEN": {
+      "display_name": "Ken Boothe",
+      "facing": -1,
+      "actions": {
+        "guardia_viva": {
+          "sheet_url": "./assets/boxeadores/KEN/ken_guardia_viva_sheet.png",
+          "sheet_size": [
+            1800,
+            750
+          ],
+          "source_master_size": [
+            2400,
+            3000
+          ],
+          "unit_scale_from_master": 0.25,
+          "provisional": true,
+          "quality_status": "PROVISIONAL_UTILIZABLE_CON_AJUSTE",
+          "source_origin": "f1 integral v004; f2-f3 rig leve",
+          "audit_defects": [
+            "Requiere ajuste fino entre f1 integral y fases f2-f3 de rig."
+          ],
+          "frames": [
+            {
+              "x": 0,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 4,
+              "label": "f1 guardia alta (integral v004)"
+            },
+            {
+              "x": 600,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 4,
+              "label": "f2 respira (rig leve)"
+            },
+            {
+              "x": 1200,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 4,
+              "label": "f3 pulso (rig leve)"
+            }
+          ]
+        },
+        "avance": {
+          "sheet_url": "./assets/boxeadores/KEN/ken_avance_sheet.png",
+          "sheet_size": [
+            2400,
+            750
+          ],
+          "source_master_size": [
+            2400,
+            3000
+          ],
+          "unit_scale_from_master": 0.25,
+          "provisional": true,
+          "quality_status": "PROVISIONAL_NECESITA_CORRECCION",
+          "source_origin": "f1-f3 rig + f4 integral v004",
+          "audit_defects": [
+            "Salto de apoyo entre f3 (rig) y f4 (integral v004)."
+          ],
+          "frames": [
+            {
+              "x": 0,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 3,
+              "label": "f1 despegue (rig)"
+            },
+            {
+              "x": 600,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 3,
+              "label": "f2 paso (rig)"
+            },
+            {
+              "x": 1200,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 3,
+              "label": "f3 traslado (rig)"
+            },
+            {
+              "x": 1800,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 3,
+              "label": "f4 cierre (integral v004)"
+            }
+          ]
+        },
+        "retroceso": {
+          "sheet_url": "./assets/boxeadores/KEN/ken_retroceso_sheet.png",
+          "sheet_size": [
+            2400,
+            750
+          ],
+          "source_master_size": [
+            2400,
+            3000
+          ],
+          "unit_scale_from_master": 0.25,
+          "provisional": true,
+          "quality_status": "PROVISIONAL_NECESITA_CORRECCION",
+          "source_origin": "f1-f3 rig + f4 integral v004",
+          "audit_defects": [
+            "Desajuste de altura de bota trasera al retroceder entre f3 y f4."
+          ],
+          "frames": [
+            {
+              "x": 0,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 3,
+              "label": "f1 paso atrás (rig)"
+            },
+            {
+              "x": 600,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 3,
+              "label": "f2 apoyo trasero (rig)"
+            },
+            {
+              "x": 1200,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 3,
+              "label": "f3 recogida (rig)"
+            },
+            {
+              "x": 1800,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 3,
+              "label": "f4 cierre (integral v004)"
+            }
+          ]
+        },
+        "jab_v006_candidato": {
+          "sheet_url": "./assets/ken_jab_v006/ken_jab_v006_packed_atlas.png",
+          "sheet_size": [
+            2030,
+            665
+          ],
+          "source_master_size": [
+            2400,
+            3000
+          ],
+          "unit_scale_from_master": 0.25,
+          "provisional": true,
+          "quality_status": "CANDIDATO_v006_PENDIENTE_REVISION",
+          "source_origin": "Atlas empaquetado v006: guardia v004 reutilizada (entrada y regreso) + 4 dibujos integrales nuevos (preparación, salida, extensión, retracción)",
+          "contact_point_master": [
+            273,
+            783
+          ],
+          "contact_point_600x750": [
+            68,
+            196
+          ],
+          "audit_defects": [
+            "Pendiente aprobación visual en Codex (reemplaza el rig v005 sin sobrescribirlo).",
+            "Preparación flexiona rodillas e inclina levemente la cabeza hacia adelante/abajo (~82 px en 2400×3000) cargando peso sobre la bota adelantada fija en x=1007.",
+            "Guardia reutilizada (v004) conserva un halo exterior marfil muy fino y leve solape antiguo en codo respecto a los 4 dibujos nuevos de borde tinta limpio."
+          ],
+          "frames": [
+            {
+              "drawing_id": "guardia",
+              "reused_drawing": true,
+              "x": 8,
+              "y": 8,
+              "w": 402,
+              "h": 649,
+              "trim_offset_x": 130,
+              "trim_offset_y": 46,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 2,
+              "active_attack": false,
+              "label": "01 Guardia inicial (v004 reutilizada)"
+            },
+            {
+              "drawing_id": "preparacion",
+              "reused_drawing": false,
+              "x": 418,
+              "y": 8,
+              "w": 340,
+              "h": 627,
+              "trim_offset_x": 189,
+              "trim_offset_y": 67,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 2,
+              "active_attack": false,
+              "label": "02 Preparación (nuevo integral v006)"
+            },
+            {
+              "drawing_id": "salida",
+              "reused_drawing": false,
+              "x": 766,
+              "y": 8,
+              "w": 420,
+              "h": 648,
+              "trim_offset_x": 113,
+              "trim_offset_y": 46,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 2,
+              "active_attack": true,
+              "label": "03 Salida ~60% (nuevo integral v006)"
+            },
+            {
+              "drawing_id": "extension",
+              "reused_drawing": false,
+              "x": 1194,
+              "y": 8,
+              "w": 465,
+              "h": 648,
+              "trim_offset_x": 68,
+              "trim_offset_y": 46,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 3,
+              "active_attack": true,
+              "label": "04 Extensión máxima (nuevo integral v006)"
+            },
+            {
+              "drawing_id": "retraccion",
+              "reused_drawing": false,
+              "x": 1667,
+              "y": 8,
+              "w": 355,
+              "h": 648,
+              "trim_offset_x": 179,
+              "trim_offset_y": 46,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 3,
+              "active_attack": false,
+              "label": "05 Retracción plegada (nuevo integral v006)"
+            },
+            {
+              "drawing_id": "guardia",
+              "reused_drawing": true,
+              "x": 8,
+              "y": 8,
+              "w": 402,
+              "h": 649,
+              "trim_offset_x": 130,
+              "trim_offset_y": 46,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 2,
+              "active_attack": false,
+              "label": "06 Guardia recuperada (reutiliza 01)"
+            }
+          ]
+        },
+        "recto": {
+          "sheet_url": "./assets/boxeadores/KEN/ken_recto_sheet.png",
+          "sheet_size": [
+            2400,
+            750
+          ],
+          "source_master_size": [
+            2400,
+            3000
+          ],
+          "unit_scale_from_master": 0.25,
+          "provisional": true,
+          "quality_status": "PROVISIONAL_NECESITA_RECONSTRUCCION",
+          "source_origin": "f1-f4 rig con brazo rígido + 12b_bronca",
+          "audit_defects": [
+            "Brazo atrasado corto (dx=-156 px en celda), no proyecta delante del cuerpo.",
+            "Sin rotación real de hombro/pecho ni transferencia de peso.",
+            "Corte recto bajo mentón (y=684)."
+          ],
+          "frames": [
+            {
+              "x": 0,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 3,
+              "label": "f1 carga (rig rechazado)"
+            },
+            {
+              "x": 600,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 2,
+              "label": "f2 salida (rig rechazado)"
+            },
+            {
+              "x": 1200,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 4,
+              "label": "f3 extensión (rig corto rechazado)"
+            },
+            {
+              "x": 1800,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 4,
+              "label": "f4 retorno (rig rechazado)"
+            }
+          ]
+        },
+        "bloqueo_alto": {
+          "sheet_url": "./assets/boxeadores/KEN/ken_bloqueo_alto_sheet.png",
+          "sheet_size": [
+            1800,
+            750
+          ],
+          "source_master_size": [
+            2400,
+            3000
+          ],
+          "unit_scale_from_master": 0.25,
+          "provisional": true,
+          "quality_status": "PROVISIONAL_NECESITA_CORRECCION",
+          "source_origin": "f2 integral candidato v004; f1 y f3 rig",
+          "audit_defects": [
+            "Salto postural brusco entre f1 (rig) ↔ f2 (integral v004) ↔ f3 (rig).",
+            "f1 y f3 deben redibujarse al volumen de f2."
+          ],
+          "frames": [
+            {
+              "x": 0,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 2,
+              "label": "f1 subida (rig)"
+            },
+            {
+              "x": 600,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 4,
+              "label": "f2 absorción (candidato v004)"
+            },
+            {
+              "x": 1200,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 2,
+              "label": "f3 retorno (rig)"
+            }
+          ]
+        },
+        "reaccion_golpe": {
+          "sheet_url": "./assets/boxeadores/KEN/ken_golpe_cabeza_sheet.png",
+          "sheet_size": [
+            1800,
+            750
+          ],
+          "source_master_size": [
+            2400,
+            3000
+          ],
+          "unit_scale_from_master": 0.25,
+          "provisional": true,
+          "quality_status": "PROVISIONAL_NECESITA_CORRECCION",
+          "source_origin": "f1-f3 golpe_cabeza rig + 12b_bronca",
+          "audit_defects": [
+            "Escalón recto bajo mentón (y=684).",
+            "Unión cabeza-cuello-hombro requiere pieza base limpia o redibujo integral."
+          ],
+          "frames": [
+            {
+              "x": 0,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 3,
+              "label": "f1 impacto (rig + bronca)"
+            },
+            {
+              "x": 600,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 4,
+              "label": "f2 máxima cesión (rig + bronca)"
+            },
+            {
+              "x": 1200,
+              "y": 0,
+              "w": 600,
+              "h": 750,
+              "trim_offset_x": 0,
+              "trim_offset_y": 0,
+              "source_w": 600,
+              "source_h": 750,
+              "pivot_x": 300,
+              "pivot_y": 694,
+              "duration_24fps": 3,
+              "label": "f3 recuperación (rig + bronca)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "audit_backlog_outside_prototype": [
+    {
+      "action": "gancho",
+      "status": "NECESITA_RECONSTRUCCION",
+      "note": "Brazo rígido vertical/sin giro real de torso."
+    },
+    {
+      "action": "uppercut",
+      "status": "NECESITA_RECONSTRUCCION",
+      "note": "Antebrazos tapan el rostro sin empuje de piernas/cadera."
+    },
+    {
+      "action": "bloqueo_cuerpo",
+      "status": "NECESITA_CORRECCION",
+      "note": "Rig + corte mandibular 12b_bronca."
+    },
+    {
+      "action": "esquive",
+      "status": "NECESITA_CORRECCION",
+      "note": "Corte mandibular al inclinar."
+    },
+    {
+      "action": "agachada",
+      "status": "NECESITA_CORRECCION",
+      "note": "Cuello/hombro plano al flexionar."
+    },
+    {
+      "action": "golpe_cuerpo",
+      "status": "NECESITA_CORRECCION",
+      "note": "Escalón mandíbula-cuello."
+    },
+    {
+      "action": "retroceso_fuerte",
+      "status": "NECESITA_CORRECCION",
+      "note": "Muesca hombro + mandíbula y bota trasera."
+    },
+    {
+      "action": "caida",
+      "status": "NECESITA_RECONSTRUCCION",
+      "note": "RECHAZADA: rotación global de guardia (-24°/-56°/-82°). No usar ni simular rotando guardia."
+    },
+    {
+      "action": "suelo",
+      "status": "NECESITA_RECONSTRUCCION",
+      "note": "RECHAZADA: rotación global de guardia (-86°/-82°) flotando sobre Y=2777."
+    },
+    {
+      "action": "levantada",
+      "status": "NECESITA_RECONSTRUCCION",
+      "note": "RECHAZADA: f1 rotación global + f2-f3 rig sin apoyo real en lona."
+    },
+    {
+      "action": "regreso_guardia",
+      "status": "UTILIZABLE_CON_AJUSTE",
+      "note": "f1 rig suave → f2 integral v004."
+    },
+    {
+      "action": "entrada",
+      "status": "NECESITA_CORRECCION",
+      "note": "f1-f2 rig + f3 integral v004."
+    },
+    {
+      "action": "victoria",
+      "status": "NECESITA_RECONSTRUCCION",
+      "note": "Guantes/brazos tapan rostro y axila hueca."
+    },
+    {
+      "action": "derrota_agotamiento",
+      "status": "NECESITA_RECONSTRUCCION",
+      "note": "Rig rígido idéntico a agachada leve, sin fatiga real."
+    }
+  ]
+}

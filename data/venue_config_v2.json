@@ -1,0 +1,297 @@
+{
+  "version": "venue_25d_v2_composicion",
+  "variant_id": "v2_composicion",
+  "variant_label": "Variante B — Composición ajustada",
+  "notes": "Segunda variante de composición: encuadre CAM_BANDA con inclinación suave de horizonte (menos vacío superior sin agrandar personajes), mayor aire lateral para Ramiro y Yuni, público discreto en CAM_RING y sombras de contacto pegadas a apoyos reales.",
+  "shadow_style": "grounded_discrete",
+  "viewport": {
+    "width": 1920,
+    "height": 1080,
+    "horizon_y": 540
+  },
+  "cameras": {
+    "CAM_RING": {
+      "label": "CAM_RING (Combate limpio)",
+      "x": 0,
+      "y": 520,
+      "z": 620,
+      "focal": 1180,
+      "horizon_y": 540
+    },
+    "CAM_BANDA": {
+      "label": "CAM_BANDA (Plano general llegada)",
+      "x": 0,
+      "y": 410,
+      "z": -660,
+      "focal": 1055,
+      "horizon_y": 315
+    },
+    "CAM_BANDA_CLOSE": {
+      "label": "CAM_BANDA (Acercamiento contenido)",
+      "x": 0,
+      "y": 388,
+      "z": -595,
+      "focal": 1075,
+      "horizon_y": 342
+    },
+    "transition": {
+      "duration_s": 2,
+      "arc_lift_y": 115,
+      "near_clip_dz": 140
+    }
+  },
+  "ring": {
+    "wx": 0,
+    "platform_y": 160,
+    "base_z": 1800,
+    "reference_dz": 1180,
+    "fighter_floor_offset_from_bottom": 162,
+    "layers": [
+      {
+        "id": "publico_fondo",
+        "url": "./assets/ring/03_publico.png",
+        "z": 1920,
+        "scale_mul": 1.1
+      },
+      {
+        "id": "luces",
+        "url": "./assets/ring/02_luces.png",
+        "z": 1880,
+        "scale_mul": 1.04
+      },
+      {
+        "id": "cuerdas_traseras",
+        "url": "./assets/ring/04_cuerdas_traseras.png",
+        "z": 1845,
+        "scale_mul": 1.015
+      },
+      {
+        "id": "postes",
+        "url": "./assets/ring/05_postes.png",
+        "z": 1825,
+        "scale_mul": 1.005
+      },
+      {
+        "id": "lona",
+        "url": "./assets/ring/06_lona.png",
+        "z": 1800,
+        "scale_mul": 1
+      },
+      {
+        "id": "cuerdas_delanteras",
+        "url": "./assets/ring/07_cuerdas_delanteras.png",
+        "z": 1755,
+        "scale_mul": 0.985
+      }
+    ],
+    "bell": {
+      "url": "./assets/ring/08_campana_completa.png",
+      "wx": 745,
+      "wy": 155,
+      "wz": 1740,
+      "world_height": 175
+    }
+  },
+  "dancer_v009": {
+    "id": "BAILARINA_v009",
+    "label": "Bailarina v009 (aprobada)",
+    "wx": -18,
+    "wy": 0,
+    "wz": 165,
+    "world_height": 345,
+    "cycle_s": 3,
+    "clearance_radius": 110
+  },
+  "band": [
+    {
+      "id": "YAMI",
+      "name": "Yami (Batería)",
+      "instrument": "bateria",
+      "wx": 160,
+      "wy": 0,
+      "wz": 670,
+      "world_height": 388,
+      "footprint_w": 365,
+      "height_note": "Batería despejada a la derecha del eje central de la bailarina"
+    },
+    {
+      "id": "CHIQUI",
+      "name": "Chiqui (Teclado)",
+      "instrument": "teclado",
+      "wx": -490,
+      "wy": 0,
+      "wz": 530,
+      "world_height": 402,
+      "footprint_w": 225,
+      "height_note": "Teclado izquierdo con aire entre Ramiro y Chicho"
+    },
+    {
+      "id": "NACHO",
+      "name": "Nacho (Teclado)",
+      "instrument": "teclado",
+      "wx": 525,
+      "wy": 0,
+      "wz": 530,
+      "world_height": 405,
+      "footprint_w": 225,
+      "height_note": "Teclado derecho con aire entre Danilo y Yuni"
+    },
+    {
+      "id": "CHICHO",
+      "name": "Chicho (Trompeta)",
+      "instrument": "trompeta",
+      "wx": -270,
+      "wy": 0,
+      "wz": 415,
+      "world_height": 344,
+      "footprint_w": 175,
+      "height_note": "Claramente más bajo que Ramiro, Yuni y Danilo a igual profundidad"
+    },
+    {
+      "id": "DANILO",
+      "name": "Danilo (Saxo)",
+      "instrument": "saxo",
+      "wx": 355,
+      "wy": 0,
+      "wz": 415,
+      "world_height": 448,
+      "footprint_w": 185,
+      "height_note": "Alto y bien separado de Yami y Nacho"
+    },
+    {
+      "id": "RAMIRO",
+      "name": "Ramiro (Voz y Guitarra)",
+      "instrument": "voz_guitarra",
+      "wx": -645,
+      "wy": 0,
+      "wz": 335,
+      "world_height": 412,
+      "footprint_w": 225,
+      "height_note": "Frente izquierdo con amplio margen lateral de aire alrededor de guitarra y micrófono"
+    },
+    {
+      "id": "YUNI",
+      "name": "Yuni (Bajo)",
+      "instrument": "bajo",
+      "wx": 655,
+      "wy": 0,
+      "wz": 335,
+      "world_height": 416,
+      "footprint_w": 235,
+      "height_note": "Frente derecho con amplio margen lateral de aire alrededor del mástil del bajo"
+    }
+  ],
+  "crowd_horizon": {
+    "far_wy": -22,
+    "mid_wy": -36,
+    "far_h": 225,
+    "mid_h": 185
+  },
+  "crowd_groups": [
+    {
+      "id": "hall_far_left",
+      "label": "Público lateral salón izq",
+      "kind": "cycle_cluster",
+      "crop_slot": "left_pair",
+      "wx": -1180,
+      "wy": -92,
+      "wz": 1545,
+      "world_height": 235,
+      "phase_offset_s": 0.12,
+      "flip_x": false,
+      "visible_in_both": false
+    },
+    {
+      "id": "ring_flank_left",
+      "label": "Público pie de ring izq (discreto en CAM_RING)",
+      "kind": "cycle_cluster",
+      "crop_slot": "right_pair",
+      "wx": -815,
+      "wy": -108,
+      "wz": 1555,
+      "world_height": 220,
+      "phase_offset_s": 0.42,
+      "flip_x": false,
+      "visible_in_both": true
+    },
+    {
+      "id": "bridge_mid_left",
+      "label": "Público puente izq (bajo borde del ring)",
+      "kind": "cycle_cluster",
+      "crop_slot": "left_pair",
+      "wx": -390,
+      "wy": -116,
+      "wz": 1565,
+      "world_height": 212,
+      "phase_offset_s": 0.78,
+      "flip_x": true,
+      "visible_in_both": true
+    },
+    {
+      "id": "bridge_mid_right",
+      "label": "Público puente der (bajo borde del ring)",
+      "kind": "cycle_cluster",
+      "crop_slot": "right_pair",
+      "wx": 410,
+      "wy": -116,
+      "wz": 1565,
+      "world_height": 212,
+      "phase_offset_s": 0.27,
+      "flip_x": false,
+      "visible_in_both": true
+    },
+    {
+      "id": "ring_flank_right",
+      "label": "Público pie de ring der (discreto en CAM_RING)",
+      "kind": "cycle_cluster",
+      "crop_slot": "left_pair",
+      "wx": 835,
+      "wy": -108,
+      "wz": 1555,
+      "world_height": 220,
+      "phase_offset_s": 0.65,
+      "flip_x": true,
+      "visible_in_both": true
+    },
+    {
+      "id": "hall_far_right",
+      "label": "Público lateral salón der",
+      "kind": "cycle_cluster",
+      "crop_slot": "right_pair",
+      "wx": 1200,
+      "wy": -92,
+      "wz": 1545,
+      "world_height": 235,
+      "phase_offset_s": 0.91,
+      "flip_x": true,
+      "visible_in_both": false
+    }
+  ],
+  "sequence": {
+    "sim_hz": 120,
+    "video_fps": 24,
+    "preroll_s": 0,
+    "total_duration_s": 30.5,
+    "audio_wav_url": "./assets/audio/sound_setters_demo.mp3",
+    "markers_provisional": [
+      {
+        "id": "campana_inicio",
+        "song_time_s": 0.84,
+        "label": "Campana inicio (PROVISIONAL)",
+        "provisional": true
+      },
+      {
+        "id": "campana_pico",
+        "song_time_s": 1.1,
+        "label": "Campana pico (PROVISIONAL)",
+        "provisional": true
+      },
+      {
+        "id": "primer_pico_bateria",
+        "song_time_s": 2.76,
+        "label": "Primer pico batería (PROVISIONAL)",
+        "provisional": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "ruleset_version": "boxing_proto_0.1.0",
+  "sim_hz": 120,
+  "video_fps": 24,
+  "ticks_per_video_frame": 5,
+  "stage": {
+    "width": 1920,
+    "height": 1080,
+    "floor_y": 918,
+    "ring_left_x": 380,
+    "ring_right_x": 1540,
+    "min_separation_px": 220,
+    "sprite_scale": 0.9
+  },
+  "presentation": {
+    "preroll_s": 3.0,
+    "flyer_fade_out_s": 0.45,
+    "press_play_blink_hz": 2.0,
+    "audio_wav_url": "./assets/audio/sound_setters_demo.mp3",
+    "audio_demo_source_note": "Copia MP3 192 kbps derivada del WAV oficial (246.000 s, lag 0.0 ms).",
+    "audio_duration_s": 246.0,
+    "markers_provisional": [
+      {
+        "id": "campana_inicio",
+        "song_time_s": 0.84,
+        "label": "Campana inicio (PROVISIONAL)",
+        "provisional": true,
+        "note": "Transitorio medido en v005; pendiente confirmación auditiva/espectral."
+      },
+      {
+        "id": "campana_pico",
+        "song_time_s": 1.10,
+        "label": "Campana pico (PROVISIONAL)",
+        "provisional": true,
+        "note": "Pico medido en v005; pendiente confirmación específica."
+      },
+      {
+        "id": "primer_pico_bateria",
+        "song_time_s": 2.76,
+        "label": "Primer pico batería (PROVISIONAL)",
+        "provisional": true,
+        "note": "Transitorio medido en v005; no confirmado como golpe específico de instrumento."
+      }
+    ]
+  },
+  "combat": {
+    "max_hp": 100,
+    "initial_positions": {
+      "JACKIE": 740,
+      "KEN": 1180
+    },
+    "walk_forward_px_per_s": 260,
+    "walk_backward_px_per_s": 200,
+    "block_chip_damage_factor": 0.25,
+    "knockback_px": {
+      "jab_clean": 34,
+      "jab_blocked": 16,
+      "recto_clean": 62,
+      "recto_blocked": 28
+    },
+    "hitstop_frames_24fps": {
+      "jab_clean": 2,
+      "jab_blocked": 1,
+      "recto_clean": 3,
+      "recto_blocked": 2
+    },
+    "attacks": {
+      "jab": {
+        "damage": 7,
+        "blocked_damage": 2,
+        "duration_frames_24fps": [1, 2, 2, 3, 2],
+        "active_frame_indices": [2, 3],
+        "hit_type": "light",
+        "vfx_hit": "impacto_leve",
+        "vfx_block": "bloqueo",
+        "vfx_trail": "trazo_golpe",
+        "hitbox_local": { "x1": 45, "y1": -530, "x2": 228, "y2": -405 }
+      },
+      "recto": {
+        "damage": 15,
+        "blocked_damage": 4,
+        "duration_frames_24fps": [3, 2, 4, 4],
+        "active_frame_indices": [2],
+        "hit_type": "heavy",
+        "vfx_hit": "impacto_fuerte",
+        "vfx_block": "bloqueo",
+        "vfx_trail": "trazo_golpe",
+        "hitbox_local": { "x1": 55, "y1": -530, "x2": 248, "y2": -395 }
+      }
+    },
+    "actions": {
+      "guardia_viva": {
+        "loop": true,
+        "duration_frames_24fps": [4, 4, 4]
+      },
+      "avance": {
+        "loop": true,
+        "duration_frames_24fps": [3, 3, 3, 3]
+      },
+      "retroceso": {
+        "loop": true,
+        "duration_frames_24fps": [3, 3, 3, 3]
+      },
+      "bloqueo_alto": {
+        "loop": false,
+        "hold_frame_index": 1,
+        "duration_frames_24fps": [2, 4, 2]
+      },
+      "reaccion_golpe": {
+        "loop": false,
+        "duration_frames_24fps": [3, 4, 3]
+      }
+    },
+    "hurtboxes_local": {
+      "head": { "x1": -66, "y1": -625, "x2": 36, "y2": -485 },
+      "body": { "x1": -92, "y1": -485, "x2": 48, "y2": -220 }
+    },
+    "pushbox_half_width": 110
+  }
+}

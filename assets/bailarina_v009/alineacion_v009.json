@@ -1,0 +1,200 @@
+{
+  "heads": {
+    "CABEZA_01_sonrisa_abierta": {
+      "archivo": "CABEZA_01_sonrisa_abierta.png",
+      "size": [
+        79,
+        87
+      ],
+      "pivote_union_local": [
+        39.5,
+        79.0
+      ]
+    },
+    "CABEZA_02_sonrisa_suave": {
+      "archivo": "CABEZA_02_sonrisa_suave.png",
+      "size": [
+        79,
+        87
+      ],
+      "pivote_union_local": [
+        39.5,
+        79.0
+      ]
+    },
+    "CABEZA_03_ojos_cerrados": {
+      "archivo": "CABEZA_03_ojos_cerrados.png",
+      "size": [
+        78,
+        88
+      ],
+      "pivote_union_local": [
+        39.0,
+        79.0
+      ]
+    }
+  },
+  "torsos": {
+    "TORSO_01_erguida": {
+      "archivo": "TORSO_01_erguida.png",
+      "size": [
+        161,
+        158
+      ],
+      "pivote_cintura_local": [
+        82,
+        146
+      ],
+      "pivote_cintura_canvas": [
+        300,
+        462
+      ],
+      "union_cuello_local": [
+        82,
+        38
+      ],
+      "offset_cuello_desde_cintura": [
+        0,
+        -108
+      ]
+    },
+    "TORSO_02_intermedia_1": {
+      "archivo": "TORSO_02_intermedia_1.png",
+      "size": [
+        161,
+        158
+      ],
+      "pivote_cintura_local": [
+        77,
+        146
+      ],
+      "pivote_cintura_canvas": [
+        300,
+        480
+      ],
+      "union_cuello_local": [
+        77,
+        38
+      ],
+      "offset_cuello_desde_cintura": [
+        0,
+        -108
+      ]
+    },
+    "TORSO_03_intermedia_2": {
+      "archivo": "TORSO_03_intermedia_2.png",
+      "size": [
+        160,
+        198
+      ],
+      "pivote_cintura_local": [
+        73,
+        186
+      ],
+      "pivote_cintura_canvas": [
+        304,
+        498
+      ],
+      "union_cuello_local": [
+        73,
+        78
+      ],
+      "offset_cuello_desde_cintura": [
+        0,
+        -108
+      ]
+    },
+    "TORSO_04_baja": {
+      "archivo": "TORSO_04_baja.png",
+      "size": [
+        159,
+        198
+      ],
+      "pivote_cintura_local": [
+        70,
+        186
+      ],
+      "pivote_cintura_canvas": [
+        318,
+        514
+      ],
+      "union_cuello_local": [
+        70,
+        78
+      ],
+      "offset_cuello_desde_cintura": [
+        0,
+        -108
+      ]
+    },
+    "TORSO_05_apoyo_der_izq_arriba": {
+      "archivo": "TORSO_05_apoyo_der_izq_arriba.png",
+      "size": [
+        203,
+        198
+      ],
+      "pivote_cintura_local": [
+        101,
+        186
+      ],
+      "pivote_cintura_canvas": [
+        282,
+        464
+      ],
+      "union_cuello_local": [
+        99,
+        80
+      ],
+      "offset_cuello_desde_cintura": [
+        -2,
+        -106
+      ]
+    },
+    "TORSO_06_cruce_toque_punta": {
+      "archivo": "TORSO_06_cruce_toque_punta.png",
+      "size": [
+        211,
+        198
+      ],
+      "pivote_cintura_local": [
+        106,
+        186
+      ],
+      "pivote_cintura_canvas": [
+        318,
+        474
+      ],
+      "union_cuello_local": [
+        108,
+        82
+      ],
+      "offset_cuello_desde_cintura": [
+        2,
+        -104
+      ]
+    },
+    "TORSO_07_push_pull": {
+      "archivo": "TORSO_07_push_pull.png",
+      "size": [
+        261,
+        167
+      ],
+      "pivote_cintura_local": [
+        156,
+        155
+      ],
+      "pivote_cintura_canvas": [
+        302,
+        478
+      ],
+      "union_cuello_local": [
+        150,
+        43
+      ],
+      "offset_cuello_desde_cintura": [
+        -6,
+        -112
+      ]
+    }
+  }
+}
